@@ -12,6 +12,8 @@
 [![License](https://img.shields.io/pypi/l/mathlas-mcp)](https://github.com/Archerkattri/mathlas/blob/main/LICENSE)
 [![Python](https://img.shields.io/pypi/pyversions/mathlas-mcp)](https://pypi.org/project/mathlas-mcp/)
 [![HF dataset](https://img.shields.io/badge/HF%20dataset-mathlas--corpus-yellow)](https://huggingface.co/datasets/kattri15/mathlas-corpus)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-archerkattri-mathlas-095f0a2a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-archerkattri-mathlas-095f0a2a)
+
 
 **Available on** [mcp.so](https://mcp.so/server/mathlas/Archerkattri) · [Glama](https://glama.ai/mcp/servers/Archerkattri/mathlas) · listed in [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) and [best-of-lean4](https://github.com/34j/best-of-lean4).
 
